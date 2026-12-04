@@ -70,6 +70,11 @@ The change is then announced on the Discourse specifications forum, and for one 
 can veto it. A veto does not block the change; it moves it up to a Major change. Without a
 veto the pull request is merged after the week, and the Problem Report closes.
 
+The announcement is a reply in the Discourse topic
+[MINOR Change reviews](https://discourse.openehr.org/t/minor-change-reviews/17544) that pings
+every SEC member. Its template and the list of members are in `minor-change-notice.md`; in
+practice the notices give two weeks.
+
 Qualifies: a change to a class in the BMM (attributes, types, functions); a cardinality
 relaxed, such as mandatory to optional or `1..*` to `0..*`; a relaxed pattern or uniqueness
 rule; a small optional addition that follows an existing pattern.

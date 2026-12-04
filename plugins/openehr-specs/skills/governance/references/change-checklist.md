@@ -76,6 +76,17 @@ Other implementations are out of scope; name a known effect on them under Impact
 - The level (Fix, Minor change, Major change) is that of the whole change, not of the smallest
   pull request in it.
 
+## Label, component and Fix Version
+
+Three things are set outside the files and are easy to forget. Check them each time:
+
+| When | Check |
+|---|---|
+| The pull request is opened | Every pull request of the change carries the level label: `fix`, `minor` or `major`. The same label on all of them, that of the whole change. |
+| The pull request is opened | The ticket has Component/s set, one per specification the change touches. No Fix Version yet. |
+| A Minor change has its two approvals | The notice is posted on Discourse, and a comment on the collection pull request says until when the two-week notice period runs (`minor-change-notice.md`). |
+| The pull requests are merged | The ticket is closed with a resolution and its Fix Version, one per component touched: the numbered version when the SEC has settled the release the work belongs to (such as the AM 2.4 work), otherwise `Release NEXT` (SKILL.md, "Release allocation"). Use only a version that exists in Jira; when it is missing, say so. |
+
 ## Recording the result
 
 A step that was checked and found unaffected is a finding, and the approver has to be able to

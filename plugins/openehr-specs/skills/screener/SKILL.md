@@ -32,8 +32,12 @@ entry of part 1 and each "Answer" of part 2, and drop or annotate what does not 
 
 - **Ready to merge, Minor change.** The script counts the week from the approval that
   completed the set. The workflow counts it from the announcement on Discourse, which the
-  script cannot see: look for the announcement and a veto (Discourse MCP or search), or tell
-  the user to confirm both.
+  script cannot see: look for the announcement and a veto in the Discourse topic
+  [MINOR Change reviews](https://discourse.openehr.org/t/minor-change-reviews/17544)
+  (Discourse MCP or search), or tell the user to confirm both. The end date is in the notice and in a
+  comment on the collection pull request.
+  A change with two approvals and no notice there needs one first (`governance` skill,
+  `references/minor-change-notice.md`).
 - **Ready to merge, Major change.** Three approvals confirm the text; the SEC vote is on
   the Change Request ticket. Check that the vote is recorded there.
 - **Close.** The pull request is merged and the ticket is open (tickets close on merge,
