@@ -100,6 +100,13 @@ compatible change that adds nothing new in kind is a **Minor change**; everythin
 An SEC member who disagrees with the level moves the change up before the merge; nobody can
 block a change alone.
 
+**Minor change notice.** When the pull request of a Minor change has its two approvals, draft
+the notice for the Discourse topic
+[MINOR Change reviews](https://discourse.openehr.org/t/minor-change-reviews/17544): one reply
+per change with the ticket, the pull requests and the end of the notice period, pinging every
+SEC member. The checks before it, the template and the list of members to ping are in
+`references/minor-change-notice.md`.
+
 A Major change goes: a Change Request ticket, candidate solutions, an optional 30-day ballot on Discourse for an
 impactful change, the SEC vote (at least half of the members present and two-thirds of those
 in favour, or two-thirds of the members on the ticket), then a pull request with three SEC
