@@ -53,7 +53,7 @@ The notice period is also recorded where the change is: a comment on the collect
 request, posted on the same day as the Discourse reply, with the same end date.
 
 ```
-Minor change with two SEC approvals. Notice period of two weeks, until <YYYY-MM-DD>: <URL of the Discourse reply>. Review and comments are welcome until then; an objection moves it up to a Major change. Merge after that date.
+Minor change with two SEC approvals. Notice period of two weeks, from <YYYY-MM-DD> to <YYYY-MM-DD>: <URL of the Discourse reply>. Review and comments are welcome until then; an objection moves it up to a Major change. Merge after that date.
 ```
 
 - One comment, on the collection pull request only. The other pull requests of the change
