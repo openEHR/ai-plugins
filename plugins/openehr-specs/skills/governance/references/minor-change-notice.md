@@ -47,6 +47,24 @@ The change has its <two | three> SEC approvals and is ready to merge. As a Minor
   out.
 - Summary and links only. The reasoning is in the ticket and the pull request.
 
+## Comment on the pull request
+
+The notice period is also recorded where the change is: a comment on the collection pull
+request, posted on the same day as the Discourse reply, with the same end date.
+
+```
+Minor change with two SEC approvals. Notice period of two weeks, until <YYYY-MM-DD>: <URL of the Discourse reply>. Review and comments are welcome until then; an objection moves it up to a Major change. Merge after that date.
+```
+
+- One comment, on the collection pull request only. The other pull requests of the change
+  already point to it.
+- Link the reply itself, not only the topic. When the reply is not posted yet, draft the
+  comment with the topic URL and say that the link has to be replaced.
+- Like the notice, it is drafted for the user; post it only when the user asks
+  (`tracker-writing` skill for the form).
+- Whoever merges checks this comment for the date. A pull request with two approvals and no
+  such comment has not started its notice period.
+
 ## Who is pinged
 
 Every SEC member except the person who posts the notice. Members as listed on the openEHR
@@ -88,5 +106,5 @@ The ping line, to copy; remove the person who posts:
 
 - An objection in the topic or on the pull request moves the change up to a Major change: tell
   the user, do not merge.
-- Without one, the pull requests are merged after the end date, the collection last, and the
+- Without one, the pull requests are merged after the end date given in the pull request comment, the collection last, and the
   ticket is closed with its Fix Version (SKILL.md, "Release allocation").

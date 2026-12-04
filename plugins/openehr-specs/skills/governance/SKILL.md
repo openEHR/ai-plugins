@@ -104,8 +104,9 @@ block a change alone.
 the notice for the Discourse topic
 [MINOR Change reviews](https://discourse.openehr.org/t/minor-change-reviews/17544): one reply
 per change with the ticket, the pull requests and the end of the notice period, pinging every
-SEC member. The checks before it, the template and the list of members to ping are in
-`references/minor-change-notice.md`.
+SEC member. A comment on the collection pull request records the same: two approvals, a notice
+period of two weeks, and the date it ends. The checks before it, both templates and the list of
+members to ping are in `references/minor-change-notice.md`.
 
 A Major change goes: a Change Request ticket, candidate solutions, an optional 30-day ballot on Discourse for an
 impactful change, the SEC vote (at least half of the members present and two-thirds of those
