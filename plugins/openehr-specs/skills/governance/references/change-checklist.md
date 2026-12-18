@@ -27,7 +27,8 @@ A change with no model part skips step 1 and starts with the text.
 | BMM mirrors (JSON, ODIN, YAML) | `specifications-ITS-BMM/components/<COMPONENT>/` | Every BMM change. Not edited by hand: the JSON is imported from the component repository and the ODIN and YAML are regenerated (that repository's `AGENTS.md`; `../../bmm-authoring/references/p-bmm-json.md`). Check that the mirror carries the new `schema_revision` |
 | XML schemas | `specifications-ITS-XML/components/<COMPONENT>/` (RM, AM, BASE, OET, QUERY) | A class, attribute, type or cardinality that is serialised changes |
 | JSON schemas | `specifications-ITS-JSON/components/<COMPONENT>/` (RM, AM, BASE) | The same |
-| OpenAPI files, simplified formats | `specifications-ITS-REST` (its-rest skill) | A type the REST API carries, or a rule of the simplified formats, changes |
+| OpenAPI files | `specifications-ITS-REST/specifications/` (its-rest skill) | A type the REST API carries changes |
+| Simplified formats (FLAT, structured, web template) | `specifications-ITS-REST/docs/simplified_formats/` (authoring skill): the RM mapping tables and examples in `master05-rm_mapping.adoc`, the `ctx/` defaults in `master06-context_information.adoc` | An RM attribute is added, renamed, removed or changes type or cardinality on a class that appears in compositions (`COMPOSITION`, `ENTRY` and its subtypes, `EVENT_CONTEXT`, the data types), or a rule of the simplified formats changes. A new optional attribute gets a FLAT path with a `_` prefix (as `/_expiry_time`); say in the pull request whether it gets a `ctx/` default |
 | ADL, cADL and ODIN grammars | `adl-antlr`, `src/main/antlr/adl/` | The syntax of ADL 1.4, ADL2, ODIN or the base expressions changes |
 | AQL grammar | `specifications-QUERY/docs/AQL/grammar/` | The AQL syntax changes |
 | Terminology | `specifications-TERM/computable/XML/` | A code, code set or vocabulary the text names is added, changed or removed. The FHIR files are generated from the XML (that repository's `AGENTS.md`) |
@@ -42,7 +43,7 @@ a change may need a new schema release there; say so in the pull request instead
 |---|---|---|---|---|---|
 | Prose only, meaning unchanged | no | yes | no | no | no |
 | Class description | yes | where the prose repeats it | no | BMM mirrors | no |
-| Class, attribute, type or cardinality | yes | yes | check | BMM mirrors, XML and JSON schemas, OpenAPI | check |
+| Class, attribute, type or cardinality | yes | yes | check | BMM mirrors, XML and JSON schemas, OpenAPI; simplified formats for an RM class that appears in compositions | check |
 | Function or invariant | yes | yes | check | BMM mirrors | check |
 | Syntax (ADL, ODIN, AQL, expressions) | no | yes | check | grammar | check |
 | Code, term or code set | no | yes | check | terminology | check |
